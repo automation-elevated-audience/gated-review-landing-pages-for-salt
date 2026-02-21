@@ -1,104 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, nofollow" />
-  <title>Rate Your Experience | Salt HVAC</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/style.css" />
-  <style>
-    .location-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      width: 100%;
-      margin-top: 1.75rem;
-    }
-
-    .location-btn {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      width: 100%;
-      padding: 1.125rem 1.375rem;
-      background: var(--color-accent);
-      color: var(--color-primary);
-      border: none;
-      border-radius: var(--radius-btn);
-      font-family: var(--font-display);
-      font-size: 1.05rem;
-      font-weight: 400;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      text-decoration: none;
-      cursor: pointer;
-      box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.18);
-      transition: background var(--transition-fast), box-shadow var(--transition-fast), transform var(--transition-fast);
-      touch-action: manipulation;
-    }
-
-    .location-btn:hover {
-      background: #e6b800;
-      box-shadow: 0 4px 16px rgba(255, 204, 41, 0.45);
-    }
-
-    .location-btn:active {
-      transform: scale(0.985);
-    }
-
-    .location-btn__arrow {
-      font-size: 1.2rem;
-      flex-shrink: 0;
-    }
-  </style>
-</head>
-<body>
-  <div class="page-wrapper">
-
-    <!-- ===== HEADER ===== -->
-    <header class="site-header">
-      <div class="logo-lockup">
-        <img
-          class="logo-img"
-          src="assets/salt.jpg"
-          alt="Salt Service Co. — Est. 1984 | Plumbing | Air | Electric"
-        />
-      </div>
-    </header>
-
-    <!-- ===== MAIN CARD ===== -->
-    <main class="card" role="main">
-      <h1 class="card__title">Select Your Location</h1>
-      <p class="card__subtitle">Choose the location you visited to leave your review.</p>
-
-      <nav class="location-grid" aria-label="Location selection">
-        <a class="location-btn" href="austin/">
-          <span>Austin, TX</span>
-          <span class="location-btn__arrow">&#8250;</span>
-        </a>
-        <a class="location-btn" href="hutto/">
-          <span>Hutto, TX</span>
-          <span class="location-btn__arrow">&#8250;</span>
-        </a>
-        <a class="location-btn" href="bee-cave/">
-          <span>Bee Cave, TX</span>
-          <span class="location-btn__arrow">&#8250;</span>
-        </a>
-      </nav>
-    </main>
-
-    <!-- ===== FOOTER ===== -->
-    <footer class="site-footer">
-      <p>&copy; <span id="footer-year"></span> Salt HVAC. All rights reserved.</p>
-    </footer>
-
-  </div><!-- /.page-wrapper -->
-
-  <script>
-    document.getElementById('footer-year').textContent = new Date().getFullYear();
-  </script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Rate Your Experience | Salt HVAC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
