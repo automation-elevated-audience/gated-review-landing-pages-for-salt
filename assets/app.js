@@ -19,8 +19,7 @@
   // {
   //   location:    "Austin, TX",
   //   locationKey: "austin",
-  //   gbpUrl:      "https://share.google/...",
-  //   webhookUrl:  "https://services.leadconnectorhq.com/..."
+  //   gbpUrl:      "https://share.google/..."
   // }
 
   /* ---- Runtime state ---- */
@@ -274,7 +273,7 @@
      WEBHOOK POST
      ============================================================ */
   function postToWebhook(payload) {
-    return fetch(CONFIG.webhookUrl, {
+    return fetch('/api/submit', {
       method:  'POST',
       headers: { 'Content-Type': 'application/json' },
       body:    JSON.stringify(payload)
